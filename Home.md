@@ -91,11 +91,11 @@ Will support live audio and video sources and will dynamically compress them bef
 
 ### Installation
 
-Download the server side (62K), unzip its content in an empty directory (C:\MMRTPServer for instance) and run the install.bat file.
+Download the [server side (62K)](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/MMRTPServer.zip), unzip its content in an empty directory (C:\MMRTPServer for instance) and run the install.bat file.
 
 You can download a sample clip too :
 
-Sample clip (806K)
+[Sample clip (806K)](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/MVI_8928003.mov)
 (QuickTime - hinted - mov - 320x240 - 15 fps - JPEG - PCM audio).
 
 These clips can be streamed by both Morgan Streaming Server and Darwin Streaming Server and can be played (on client side) by Windows Media Player 6 using Morgan RTP Source Filter and Morgan M-JPEG codec.
@@ -161,7 +161,7 @@ thread_priority can be :
 
 ### Installation
 
-Download the client side (103K), unzip its content in an empty directory (C:\MMRTPClient for instance) and run the install.bat file.
+Download the [client side (103K)](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/MMRTPClient.zip), unzip its content in an empty directory (C:\MMRTPClient for instance) and run the install.bat file.
 
 ### Content
 
@@ -246,7 +246,7 @@ Morgan RTP DirectShow Filters have been compiled using DirectX 8.1 SDK but they 
 
 ## Source code :
 
-Source code of Morgan Streaming Server is available here (505K).
+Source code of Morgan Streaming Server is available [here (505K)](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/MSS_v1_0.zip).
 
 Note that it contains a modified version of liveMedia library.
 
