@@ -1,6 +1,6 @@
-Welcome to the RTP-DirectShow-Filters wiki!
+# Welcome to the RTP-DirectShow-Filters wiki!
 
-What is this ?
+## What is this ?
 
 It is a set of DirectShow filters that allows you to perform media-streaming on your Windows PC :
 
@@ -10,13 +10,15 @@ DirectShow is a sub-system of Microsoft DirectX dedicated to media content on Wi
 
 Morgan RTP DirectShow Filters are using RTP, RTCP, RTSP and SDP standard Internet protocols.
 
-Screenshots
+## Screenshots
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/wmp6.jpg)
 
 Windows Media Player automatically uses the
 Morgan RTP Source Filter to play media content
 delivered by a streaming server.
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/wmp6_stat.jpg)
 
 Windows Media Player 6 can display network
 statistics of Morgan RTP Source Filter.
@@ -28,7 +30,7 @@ to deliver streaming media content over a network.
 
  
 
-Morgan RTP Source Filter :
+## Morgan RTP Source Filter :
 
 
 Graph using the Morgan RTP Source Filter to play a 'JPEG' mov file
@@ -52,7 +54,7 @@ Will support more RTP payload types like JPEG2000.
 
  
 
-Morgan RTP Destination Filter :
+## Morgan RTP Destination Filter :
 
 
 Graph created by Morgan Streaming Server showing
@@ -67,7 +69,7 @@ Will supports standards RTP payload types like MPEG, JPEG and JPEG2000.
 
  
 
-Morgan Streaming Server :
+## Morgan Streaming Server :
 
 
 Morgan Streaming Server using the Morgan RTP Destination Filter
@@ -80,9 +82,9 @@ Will support live audio and video sources and will dynamically compress them bef
 
  
 
-Server side :
+## Server side :
 
-Installation
+### Installation
 
 Download the server side (62K), unzip its content in an empty directory (C:\MMRTPServer for instance) and run the install.bat file.
 
@@ -93,13 +95,13 @@ Sample clip (806K)
 
 These clips can be streamed by both Morgan Streaming Server and Darwin Streaming Server and can be played (on client side) by Windows Media Player 6 using Morgan RTP Source Filter and Morgan M-JPEG codec.
 
-Content
+### Content
 
 Install.bat : Installation script.
 RTPDest.ax : Morgan RTP Destination Filter.
 MStrmSrv.exe : Morgan Streaming Server.
 
-Usage
+### Usage
 
 Copy media files to be served in the same directory (C:\MMRTPServer for instance). It can be any media format supported by DirectShow including MPEG, MP3, AVI, MOV, DivX.
 
@@ -107,13 +109,13 @@ Run Morgan Streaming Server (MStrmSrv.exe).
 
 Media files are ready to be served and streamed to the client side. Note that RTSP server implemented in Morgan Streaming Server uses port 554.
 
-Limitations
+### Limitations
 
 Current version only supports the  'specific' RTP payload type (96, X-MS-DSHOW). Next versions will supports standards RTP payload types like MPEG, JPEG and JPEG2000.
 
 To stream MP3 files with Morgan Streaming Server these files need to have a .mpg or .mpa extension, not .mp3 ...
 
-Configuration (mss.ini)
+### Configuration (mss.ini)
 
 [RTSP]
 port=554
@@ -141,19 +143,19 @@ thread_priority can be :
 
  
 
-Client side :
+## Client side :
 
-Installation
+### Installation
 
 Download the client side (103K), unzip its content in an empty directory (C:\MMRTPClient for instance) and run the install.bat file.
 
-Content
+### Content
 
 Install.bat : Installation script.
 RTPSource.ax : Morgan RTP Source Filter.
 RTPSource.reg : Registry script.
 
-Usage
+### Usage
 
 Run Windows Media Player 6 (mplayer2.exe).
 Click on File menu, choose Open ...
@@ -166,11 +168,12 @@ Type the "rtsp://..." location of your media.
 or
 
 Double-click on an SDP file (with .sdp extension).
-Limitations
+
+### Limitations
 
 Current version supports Windows Media Player versions 7, 8 and 9 only if statistics is set to 0 in [WMP] section of MMRTPSrc.ini configuration file. If statistics is set to 1, then only WMP 6 is supported.
 
-Configuration (MMRTPSrc.ini)
+### Configuration (MMRTPSrc.ini)
 
 [FILTER]
 data_available_timeout=2000
@@ -202,7 +205,7 @@ thread_priority can be :
 
  
 
-Requirements :
+## Requirements :
 
 Morgan RTP DirectShow Filters requires 32-bits Windows PC platform with support for DirectShow (now part of DirectX) :
 
@@ -216,7 +219,7 @@ Morgan RTP DirectShow Filters have been compiled using DirectX 8.1 SDK but they 
 
  
 
-Source code :
+## Source code :
 
 Source code of Morgan Streaming Server is available here (505K).
 
