@@ -102,9 +102,9 @@ These clips can be streamed by both Morgan Streaming Server and Darwin Streaming
 
 ### Content
 
-Install.bat : Installation script.
-RTPDest.ax : Morgan RTP Destination Filter.
-MStrmSrv.exe : Morgan Streaming Server.
+* Install.bat : Installation script.
+* RTPDest.ax : Morgan RTP Destination Filter.
+* MStrmSrv.exe : Morgan Streaming Server.
 
 ### Usage
 
@@ -165,9 +165,9 @@ Download the [client side (103K)](https://github.com/gdebail/RTP-DirectShow-Filt
 
 ### Content
 
-Install.bat : Installation script.
-RTPSource.ax : Morgan RTP Source Filter.
-RTPSource.reg : Registry script.
+* Install.bat : Installation script.
+* RTPSource.ax : Morgan RTP Source Filter.
+* RTPSource.reg : Registry script.
 
 ### Usage
 
