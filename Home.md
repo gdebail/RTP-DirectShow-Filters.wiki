@@ -117,16 +117,25 @@ To stream MP3 files with Morgan Streaming Server these files need to have a .mpg
 
 ### Configuration (mss.ini)
 
-[RTSP]
-port=554
-thread_priority=0
-[Session]
-multicast=0
-mcast_addr=239.255.42.42
-[RTP]
-thread_priority=0
-[RTCP]
-thread_priority=0
+`[RTSP]`
+
+`port=554`
+
+`thread_priority=0`
+
+`[Session]`
+
+`multicast=0`
+
+`mcast_addr=239.255.42.42`
+
+`[RTP]`
+
+`thread_priority=0`
+
+`[RTCP]`
+
+`thread_priority=0`
 
 multicast can be 0 or 1 (multicast=0 means unicast)
 
@@ -175,18 +184,29 @@ Current version supports Windows Media Player versions 7, 8 and 9 only if statis
 
 ### Configuration (MMRTPSrc.ini)
 
-[FILTER]
-data_available_timeout=2000
-media_type_found_timeout=15000
-buff_size=65536
-nb_aud_buff=4
-nb_vid_buff=32
-thread_priority=0
-[RTP]
-over_tcp=0
-thread_priority=0
-[WMP]
-statistics=0
+`[FILTER]`
+
+`data_available_timeout=2000`
+
+`media_type_found_timeout=15000`
+
+`buff_size=65536`
+
+`nb_aud_buff=4`
+
+`nb_vid_buff=32`
+
+`thread_priority=0`
+
+`[RTP]`
+
+`over_tcp=0`
+
+`thread_priority=0`
+
+`[WMP]`
+
+`statistics=0`
 
 xxx_timeout are in milliseconds.
 
