@@ -263,4 +263,4 @@ RTP Destination Filter GUID is defined in :
 
 All calls to IStreamingSession (RTP Destination Filter) are done by CStreamingServerSession::onRTSPcmd in \MSS_v1_0\RTP\src\MStrmSrv\MStrmSrv.cpp
 
-Note that source code of Morgan RTP Source and Destination filters is not publically available.
+Note that source codes of Morgan [RTP Source](https://github.com/gdebail/RTP-DirectShow-Filters/tree/master/RTPSource) and [Destination filters](https://github.com/gdebail/RTP-DirectShow-Filters/tree/master/RTPDest) **are now** publically available.
