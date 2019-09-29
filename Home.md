@@ -14,30 +14,33 @@ Morgan RTP DirectShow Filters are using RTP, RTCP, RTSP and SDP standard Interne
 
 ![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/wmp6.jpg)
 
-Windows Media Player automatically uses the
-Morgan RTP Source Filter to play media content
-delivered by a streaming server.
+_Windows Media Player automatically uses the_
+_Morgan RTP Source Filter to play media content_
+_delivered by a streaming server._
 
 ![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/wmp6_stat.jpg)
 
-Windows Media Player 6 can display network
-statistics of Morgan RTP Source Filter.
+_Windows Media Player 6 can display network_
+_statistics of Morgan RTP Source Filter._
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/mss.jpg)
 
-Morgan Streaming Server uses the Morgan RTP Destination Filter
-to deliver streaming media content over a network.
+_Morgan Streaming Server uses the Morgan RTP Destination Filter_
+_to deliver streaming media content over a network._
 
 
  
 
 ## Morgan RTP Source Filter :
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/RTPSource.jpg)
 
-Graph using the Morgan RTP Source Filter to play a 'JPEG' mov file
-streamed by a Darwin Streaming Server.
+_Graph using the Morgan RTP Source Filter to play a 'JPEG' mov file_
+_streamed by a Darwin Streaming Server._
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/AMWin.jpg)
 
-Output window of the above graph.
+_Output window of the above graph._
 
 Implements an RTSP client.
 Receives RTP packets from an RTP server.
@@ -56,9 +59,10 @@ Will support more RTP payload types like JPEG2000.
 
 ## Morgan RTP Destination Filter :
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/RTPDest.jpg)
 
-Graph created by Morgan Streaming Server showing
-Morgan RTP Destination Filter streaming a mj2 file.
+_Graph created by Morgan Streaming Server showing_
+_Morgan RTP Destination Filter streaming a mj2 file._
 
 Implements an RTSP session server.
 Sends RTP packets to an RTP client.
@@ -71,11 +75,12 @@ Will supports standards RTP payload types like MPEG, JPEG and JPEG2000.
 
 ## Morgan Streaming Server :
 
+![](https://github.com/gdebail/RTP-DirectShow-Filters/blob/master/images/mss.jpg)
 
-Morgan Streaming Server using the Morgan RTP Destination Filter
-to stream an mj2 file, window content describe the RTSP session.
+_Morgan Streaming Server using the Morgan RTP Destination Filter_
+_to stream an mj2 file, window content describe the RTSP session._
 
-Implements an RTSP server.Uses Morgan RTP Destination Filter to stream media content.
+Implements an RTSP server. Uses Morgan RTP Destination Filter to stream media content.
 Can stream any media format supported by DirectShow including MPEG, MP3, AVI, MOV, DivX, via X-MS-DSHOW payload type.
 Dynamically compress uncompressed PCM audio to MP3.
 Will support live audio and video sources and will dynamically compress them before sending.
